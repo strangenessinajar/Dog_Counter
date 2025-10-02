@@ -1,0 +1,55 @@
+body {
+    background-image: url("Dogs.jpeg");
+    background-size: cover;
+  font-family: "Finger Paint", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  height: 100vh;
+}
+
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #102542;
+    
+}
+
+h2 {
+    font-size: 80px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #F9DC5C;
+    text-shadow: 2px 4px 4px rgba(46, 91, 173, 0.6);
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    font-family: "Finger Paint", sans-serif;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 20px;
+}
+
+#increment-btn {
+    background: #E84855;
+}
+
+#save-btn {
+    background: #3185FC;
+}
+
+#save-el {
+    color: #102542;
+}
+
+#all {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
